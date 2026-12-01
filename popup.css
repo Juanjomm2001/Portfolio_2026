@@ -226,3 +226,44 @@ html, body { overflow: clip; }
   .nglow.lamp { width: 200px; height: 200px; } .nglow.win { width: 140px; height: 140px; margin-left: 20px; }
   .hotspot span { opacity: 1; font-size: 8px; top: -24px; }
 }
+
+/* ---------- Escritorio / portátil (> 800px): tipografía y pop-up más grandes ---------- */
+@media (min-width: 801px) {
+  .frame { --nw: min(72vw, 620px); }
+  .brand { font-size: 23px; gap: 14px; }
+  .brand::before { width: min(72vw, 620px); }
+  .brand small { font-size: 12px; }
+  nav button { font-size: 14px; padding: 8px 15px; }
+  #mode { top: 92px; width: 40px; height: 40px; font-size: 18px; }
+  .hero { max-width: min(36vw, 520px); }
+  .hero h1 { font-size: clamp(25px, 2.6vw, 40px); }
+  .hotspot span { font-size: 12px; padding: 3px 11px; top: -32px; }
+
+  #panel { width: 33vw; min-width: 390px; max-width: 540px; max-height: 76vh; }
+  #panel .bar { padding: 14px 18px; }
+  #panel h2 { font-size: 24px; }
+  #panel .code { font-size: 12.5px; }
+  #panel .body { padding: 16px 20px 8px; font-size: 16px; }
+  #panel .sub { font-size: 12.5px; }
+  #panel .num { font-size: 12.5px; width: 28px; }
+  #panel .item-title { font-size: 18px; }
+  #panel .item-meta { font-size: 13px; margin-left: 37px; }
+  #panel .d, #panel ul.pts, #panel .tags, #panel .org, #panel .when,
+  #panel .lbl, #panel .btn, #panel .figs, #panel .grps, #panel .kick,
+  #panel .spot { margin-left: 37px; }
+  #panel ul.pts { font-size: 15.5px; }
+  #panel .tags span { font-size: 12px; padding: 3px 9px; }
+  #panel .org { font-size: 13.5px; max-width: calc(100% - 37px); }
+  #panel .when { font-size: 13px; }
+  #panel .lbl, #panel .kick { font-size: 11.5px; }
+  #panel .btn { font-size: 13.5px; padding: 6px 13px; }
+  #panel .grp summary { font-size: 14px; padding: 8px 12px; }
+  #panel .grp summary em { font-size: 11.5px; }
+  #panel .fig { max-width: 310px; }
+  #panel .fig figcaption { font-size: 11px; }
+  #panel .fig figcaption b { font-size: 15.5px; }
+  #panel .pola figcaption { font-size: 11px; }
+  #panel .spot-txt b { font-size: 16.5px; }
+  #panel .spot-txt small, #panel .spot .play { font-size: 12px; }
+  #panel .foot { font-size: 11px; padding: 10px 16px; }
+}
