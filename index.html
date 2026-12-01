@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Juan José Martínez · Spline test</title>
+  <link rel="preconnect" href="https://esm.sh" crossorigin />
+  <link rel="preconnect" href="https://prod.spline.design" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&family=Instrument+Serif&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style3.css?v=16" />
+  <link rel="stylesheet" href="popup.css?v=19" />
+</head>
+<body>
+  <div id="stage"><canvas id="scene"></canvas></div>
+  <div id="loading">Loading…</div>
+  <div class="frame"></div>
+  <div class="cross" style="top:30%;left:46%"></div>
+  <div class="cross" style="bottom:12%;left:46%"></div>
+  <div class="cross" style="bottom:12%;right:6%"></div>
+  <header class="brand">Juan José Martínez's Room<small>Applied AI Engineer</small></header>
+  <nav id="nav">
+    <button data-id="" class="active">Home</button>
+    <button data-id="whiteboard">Work</button>
+    <button data-id="computer">Projects</button>
+    <button data-id="diploma">Education</button>
+    <button data-id="travel">Experiences</button>
+    <button data-id="turntable">Hobbies</button>
+    <button data-id="phone" class="dark">Contact</button>
+  </nav>
+  <button id="mode" aria-label="Day / night" title="Day / night">☾</button>
+  <div class="hero"><h1>I turn <mark>AI</mark> prototypes into products that make a <span class="nw"><mark>difference</mark><span class="caret"></span></span></h1></div>
+  <aside id="panel" aria-live="polite"></aside>
+  <pre id="names"></pre>
+  <script type="module">import("./main.js?t=" + Date.now());</script>
+</body>
+</html>
+
+

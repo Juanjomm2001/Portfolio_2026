@@ -1,0 +1,37 @@
+# Solo para desarrollo local
+serve.py
+index-backup.html
+style.css
+style2.css
+style3-backup.css
+scene-old.splinecode
+__pycache__/
+
+# Imagenes: solo se suben las que usa la web (anade aqui una linea ! si usas otra nueva)
+img/*
+!img/badbunny_web.jpg
+!img/brewers_web.jpg
+!img/buddy_web.jpg
+!img/cabin_web.jpg
+!img/canela_web.jpg
+!img/chicago_web.jpg
+!img/dtudad_web.jpg
+!img/dtu_chavs_web.jpg
+!img/img_7110_web.jpg
+!img/img_7111_web.jpg
+!img/img_7112_web.jpg
+!img/introweek_web.jpg
+!img/juanjo_card.jpg
+!img/novonesis.png
+!img/nyhavn_web.jpg
+!img/padel.gif
+!img/padel_web.jpg
+!img/roskilde1_web.jpg
+!img/salsa.gif
+!img/veolia.png
+!img/wisconsin1_web.jpg
+!img/wisconsin2_web.jpg
+
+# Sistema
+.DS_Store
+Thumbs.db
